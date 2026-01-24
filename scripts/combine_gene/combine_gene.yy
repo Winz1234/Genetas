@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"combine_gene",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"combine_gene",
+  "parent":{
+    "name":"Script",
+    "path":"folders/Main/Script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

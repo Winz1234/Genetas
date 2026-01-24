@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"create_slime",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"create_slime",
+  "parent":{
+    "name":"Script",
+    "path":"folders/Main/Script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,8 @@
+enum GAME_STATE {
+  MENU,
+  OPEN_DIALOG,
+  TUTORIAL,
+  GAME,
+  GAME_OVER,
+}
+global.gameState = GAME_STATE.MENU
